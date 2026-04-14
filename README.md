@@ -2,7 +2,7 @@
 
 A machine learning model that classifies SMS messages as spam (malicious) or ham (legitimate) using natural language processing and a Naive Bayes classifier. Includes an interactive demo where you can paste any message and receive an instant classification.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://colab.research.google.com](https://colab.research.google.com/github/JamesNegri/phishing-spam-detector/blob/main/spam_detector.ipynb))
 
 ---
 
